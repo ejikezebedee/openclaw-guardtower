@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-guardtower"
+version = "0.4.0"
+description = "Open-source defensive repository-governance toolkit for AI-assisted code changes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "OpenClaw GuardTower contributors" }
+]
+keywords = [
+  "ai-agents",
+  "repository-governance",
+  "security",
+  "policy-as-code",
+  "provenance",
+  "open-source"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance"
+]
+
+[project.urls]
+Homepage = "https://github.com/openclaw/guardtower"
+Issues = "https://github.com/openclaw/guardtower/issues"
+
+[project.scripts]
+guardtower = "guardtower.cli:main"
+
+[tool.setuptools]
+packages = ["guardtower"]

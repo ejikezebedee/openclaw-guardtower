@@ -1,0 +1,13 @@
+{
+  "source": "gitleaks",
+  "passed": false,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "severity": "critical",
+      "title": "Mock secret finding",
+      "path": "config/demo.env",
+      "rule_id": "mock-secret"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "demo/security-check",
+          "level": "warning",
+          "message": {
+            "text": "Mock static-analysis finding for demonstration."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app.py"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

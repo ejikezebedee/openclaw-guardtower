@@ -1,0 +1,62 @@
+{
+  "name": "guardtower",
+  "version": "0.4.0",
+  "description": "GuardTower-grade repository operations with policy, provenance, risk intelligence, and isolated change control.",
+  "entrypoint": "python -m guardtower",
+  "governance": {
+    "requires_boss_approval": [
+      "commit",
+      "push",
+      "pr_create",
+      "external_post"
+    ],
+    "forbidden": [
+      "orchestrator_start",
+      "queue_polling"
+    ]
+  },
+  "guard_lock": {
+    "schema": "openclaw.guardtower.guard-lock.v1",
+    "default_ttl_seconds": 900,
+    "bound_to": [
+      "branch",
+      "head",
+      "worktree_status",
+      "gate_fingerprint"
+    ]
+  },
+  "trust_layers": [
+    "agentic_workflow_firewall",
+    "compliance_report_bundle",
+    "control_cli",
+    "demo_fixture",
+    "enterprise_adapter_catalog",
+    "github_metadata_adapter",
+    "policy_decision_engine",
+    "ruleset_mirror",
+    "security_output_parsers",
+    "secret_scan_gate",
+    "provenance_bundle",
+    "risk_intelligence",
+    "report_renderer",
+    "draft_branch_isolation"
+  ],
+  "modules": [
+    "agent_firewall",
+    "command_policy",
+    "compliance_report",
+    "commit_guard",
+    "control",
+    "demo_fixture",
+    "enterprise_adapters",
+    "github_adapter",
+    "policy_engine",
+    "pr_isolation",
+    "provenance",
+    "risk_intelligence",
+    "report_renderer",
+    "ruleset_mirror",
+    "security_parsers",
+    "secret_scan"
+  ]
+}
